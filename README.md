@@ -11,6 +11,7 @@ I build web platforms, apps and the infrastructure that runs them.
   <a href="https://qadsoft.dev"><img src="https://img.shields.io/badge/qadsoft.dev-111111?style=flat&logo=googlechrome&logoColor=white" alt="Website"></a>
   <a href="https://www.linkedin.com/in/dennis-boelling/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://www.npmjs.com/~derdennis1012"><img src="https://img.shields.io/badge/npm-CB3837?style=flat&logo=npm&logoColor=white" alt="npm"></a>
+  <a href="https://buymeacoffee.com/qadsoft"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=flat&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee"></a>
 </p>
 
 ### Open source
