@@ -4,7 +4,7 @@ I build web platforms, apps and the infrastructure that runs them.
 
 - 🏫 At **[Netzint](https://netzint.de)** I work on **[edulution](https://edulution.io)**, a self-hosted platform for schools and school authorities, covering everything from the web app to Docker deployments, Keycloak/LDAP, Nextcloud and mail.
 - 🛍️ As a freelancer at **[QAD Soft](https://qadsoft.dev)** I build Shopify stores, custom web apps and my own products.
-- 🤖 Lately: MCP servers that connect AI assistants to real-world services.
+- 🤖 Lately: MCP servers that connect AI assistants to real-world services, like [Samsung Food](https://samsung-food-mcp.qadsoft.dev/) and [WeightWatchers](https://ww-mcp.qadsoft.dev/).
 - 🌲 Based in the Black Forest, Germany.
 
 <p>
@@ -18,7 +18,8 @@ I build web platforms, apps and the infrastructure that runs them.
 
 | Project | What it is |
 |---|---|
-| 🍳 [**unofficial-samsung-food-mcp**](https://github.com/derdennis1012/unofficial-samsung-food-mcp) | MCP server, CLI and local HTTP API for Samsung Food: meal plan, shopping list, recipes and pantry from Claude, ChatGPT, Cursor or VS Code. One command: `npx unofficial-samsung-food-mcp setup` · [website](https://derdennis1012.github.io/unofficial-samsung-food-mcp/) · [npm](https://www.npmjs.com/package/unofficial-samsung-food-mcp) |
+| 🍳 [**unofficial-samsung-food-mcp**](https://github.com/derdennis1012/unofficial-samsung-food-mcp) | MCP server, CLI and local HTTP API for Samsung Food: meal plan, shopping list, recipes and pantry from Claude, ChatGPT, Cursor or VS Code. One command: `npx unofficial-samsung-food-mcp setup` · [website](https://samsung-food-mcp.qadsoft.dev/) · [npm](https://www.npmjs.com/package/unofficial-samsung-food-mcp) |
+| ⚖️ [**unofficial-weightwatchers-mcp**](https://github.com/derdennis1012/unofficial-weightwatchers-mcp) | MCP server, CLI, Node library and local HTTP API for WeightWatchers: points, diary, own recipes and foods, water and activity from Claude, Cursor or VS Code. Paste a recipe and WW works out the points · [website](https://ww-mcp.qadsoft.dev/) · [npm](https://www.npmjs.com/package/unofficial-weightwatchers-mcp) |
 | 🖥️ [**proxmox-ops-mcp**](https://github.com/derdennis1012/proxmox-ops-mcp) | MCP server for Proxmox VE: cluster, Ceph, ZFS and disk diagnostics, backup audits, maintenance planning and guarded VM operations |
 | [edulution-docs](https://github.com/edulution-io/edulution-docs) | Product documentation for edulution (Docusaurus) |
 | [edulution-installer](https://github.com/edulution-io/edulution-installer) | One-line installer and web installer for edulution |
